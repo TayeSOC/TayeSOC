@@ -1,16 +1,89 @@
-## Hi there 👋
+# Hi, I'm Taye 👋
 
-<!--
-**TayeSOC/TayeSOC** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ISC2 Certified in Cybersecurity (CC) | Aspiring SOC Analyst passionate about threat detection, incident response, and cybersecurity operations.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔐 Skills
+
+* SIEM
+* Wireshark
+* Python
+* Linux
+* SQL
+* Network Security
+* Incident Response
+* Threat Detection
+* Log Analysis
+* Security Monitoring
+
+---
+
+## 📜 Certifications
+
+* ISC2 Certified in Cybersecurity (CC)
+* IBM Cybersecurity Professional Certificate
+* Microsoft Cybersecurity Professional Certificate
+* Google Cybersecurity Professional Certificate
+* Foundation of Cybersecurity
+* Connect and Protect
+* Tools of the Trade: Linux & SQL
+* Automate Cybersecurity Tasks with Python
+* CompTIA Security+ (In View)
+
+---
+
+## 🎯 Current Focus
+
+* SOC Analysis
+* Threat Hunting
+* CompTIA Security+
+* CySA+
+* Blue Team Operations
+* Security Monitoring & Detection Engineering
+
+---
+
+## 🛠️ Tools & Technologies
+
+* Wireshark
+* Nmap
+* Linux
+* Windows Defender Firewall
+* SQL
+* Python
+* TryHackMe
+* SIEM Tools
+* Network Traffic Analysis
+
+---
+
+## 🧪 Hands-On Experience
+
+* Practiced SOC simulations on TryHackMe
+* Performed network scanning and enumeration labs
+* Conducted Linux investigations and log analysis
+* Practiced incident response and threat detection scenarios
+* Worked with cybersecurity tools for monitoring suspicious activities
+
+---
+
+## 📂 Featured Projects
+
+* Phishing Email Analysis
+* Linux Log Investigation
+* Nmap Scanning Lab
+* Wireshark Packet Analysis
+* SOC Investigation Notes
+* Python Log Analyzer
+
+---
+
+## 🌍 Connect With Me
+
+* LinkedIn: [www.linkedin.com/in/tayejohn](http://www.linkedin.com/in/tayejohn)
+* GitHub: https://github.com/TayeSOC
+
+---
+
+⭐ Founder of CyberShield Tips
